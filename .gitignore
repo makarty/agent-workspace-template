@@ -1,0 +1,23 @@
+# Репозитории проекта — отдельные Git checkout'ы под repo/
+repo/*
+!repo/.gitkeep
+
+# Scratch-зона: временные и одноразовые артефакты
+tmp/*
+!tmp/.gitkeep
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Локальные/секретные файлы
+.env
+.env.*
+*.local
